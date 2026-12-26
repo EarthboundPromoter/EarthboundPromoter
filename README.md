@@ -10,6 +10,12 @@ My methods revolve around derived data below the UI layer, collected opportunist
 
 All projects revolve around interfacing with one of the commercially available screen readers, converting game data into programmatic strings that convey vital play information, from stat readouts to coalesced and compressed visual information such as a busy combat turn in a high-synergy roguelike. Additionally, I rebuild UIs for a serial audio interface, with an eye toward UX in that mode. The principles are entirely different than for traditional GUI development.
 
+### Jisei, for Shogun Showdown
+
+A deckbuilding roguelike that revolves around tight tactical engagements. Its razor-sharp balance and Into The Breach styled displayed intents transplanted to a turn-based side scroller perspective make it entirely its own animal.
+
+By Roboatino, published by Goblinz Publishing and Gamirror Games. [Shogun Showdown on Steam](https://store.steampowered.com/app/2084000/Shogun_Showdown/). [Jisei's repository](https://github.com/EarthboundPromoter/Jisei), and its [latest release](https://github.com/EarthboundPromoter/Jisei/releases/latest).
+
 ### Chronophone, for Time Break Chronicles
 
 Slay the Spire's node-graph run structure fused with SNES-era JRPG combat, indebted mostly to Final Fantasy V and VI, across a hundred mechanically distinct characters. Six long, fruitful years in early access made something wholly singular and endlessly clever.
