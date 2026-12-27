@@ -22,6 +22,12 @@ Slay the Spire's node-graph run structure fused with SNES-era JRPG combat, indeb
 
 By Warrior General Games. [Time Break Chronicles on Steam](https://store.steampowered.com/app/1393500/Time_Break_Chronicles/). [Chronophone's repository](https://github.com/EarthboundPromoter/Chronophone), and its [latest release](https://github.com/EarthboundPromoter/Chronophone/releases/latest).
 
+### Crucible, for SpellRogue
+
+A dice-building game of wizardly synergy. Among the immense profusion of deck and dice builders out there, this one stands out for being far better balanced than most, with a lot of fun mechanics to play with. Four wizards, one per element, all of which have a huge range of spells to try out. I'd put it in a tier just below the best of the genre: Balatro, Spire, et al.
+
+By Guidelight Games, published by Ghost Ship Publishing. [SpellRogue on Steam](https://store.steampowered.com/app/1990110/SpellRogue/). [Crucible's repository](https://github.com/EarthboundPromoter/Crucible), and its [latest release](https://github.com/EarthboundPromoter/Crucible/releases/latest).
+
 ### Vigil, for Roadwarden
 
 An illustrated, low-fantasy blend of RPG and interactive fiction, with resource management, branching narratives, three classes and a beautiful soundscape. The player is a courier learning the lay of an unsettled region and its people, with only forty days to do it. Keenly observational and layered. Nothing else like it out there.
